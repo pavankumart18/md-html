@@ -1,0 +1,16 @@
+{
+  "name": "md-reader",
+  "version": "1.0.0",
+  "description": "Feed any markdown, get a designed SaaS landing page — with SEO, OG images, and one-command deploy.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "preview": "node build.js && npx --yes serve docs",
+    "deploy": "npx --yes vercel deploy --prod",
+    "deploy:preview": "npx --yes vercel deploy"
+  },
+  "dependencies": {
+    "@vercel/og": "^0.6.4"
+  },
+  "license": "MIT"
+}
